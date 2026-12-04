@@ -9,6 +9,12 @@
 
 OpenBrain is a local, file-based continuity layer for AI assistants used from a terminal. It creates a portable vault with a living state, lightweight routing, preferences, and loader instructions that work across supported CLI assistants.
 
+## Why this exists
+
+I got tired of re-explaining my context to an AI CLI at the start of every session. So I gave it a folder to remember with.
+
+OpenBrain is the open base of the brain I have been running every day since May 2026 to work and run my company: 500+ commits, thousands of notes, and sessions that start knowing what was decided yesterday. The private version has grown further than this one; what is here is the foundation, built to be forked. Tell your own assistant to grow it in the direction you need.
+
 OpenBrain is not a hosted service, database, web application, or model provider. Your files remain on your machine and the assistant you choose remains responsible for its own pricing, privacy terms, and data handling.
 
 ## What it provides
