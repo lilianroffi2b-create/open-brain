@@ -29,11 +29,16 @@ OpenBrain is not a hosted service, database, web application, or model provider.
 
 Requirements: Node.js 22.14.0 or later and Git when you want local version history.
 
-The package installs and runs as a single binary, `open-brain`.
+Install from GitHub; it gives you a single binary, `open-brain`.
 
 ```sh
-npx @lilian-rpm/open-brain@latest init
-npx @lilian-rpm/open-brain@latest scan
+git clone https://github.com/lilianroffi2b-create/open-brain.git
+cd open-brain
+npm ci && npm run build && npm link
+
+open-brain init ~/my-brain
+cd ~/my-brain
+open-brain scan
 ```
 
 `scan` builds the index; `status --auto` keeps it fresh afterward.
